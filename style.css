@@ -1,0 +1,348 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height: 50px;
+    width: 100px;
+    
+}
+.logo{
+    background-image: url(./amazon_logo.png);
+    background-size: cover;
+    height: 50px;
+    width: 100%;
+}
+/* .border{
+    height: 50px;
+} */
+.border:hover{
+    border: 1.5px solid white;
+    border-radius: 2px;
+}
+.add-1{
+    color: #cccccc;
+    font-size: 0.85rem;
+    margin-left: 15px;
+}
+.add-2{
+    font-weight: bold;
+    margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+.nav-address{
+    margin: 5px;
+}
+.nav-search{
+    display: flex;
+    background-color: aquamarine;
+    height: 40px;
+    width: 620px;
+    border-radius: 4px;
+    margin-left: 6px;
+}
+.nav-search:hover{
+    border: 3.5px solid #dc9c47;
+}
+.search-select{
+    background-color: #f3f3ed;
+    border-top-left-radius:4px ;
+    border-bottom-left-radius: 4px;
+    width: 60px;
+    border: none;
+    text-align: center;
+}
+.search-input{
+    font-size: 1rem;
+    width: 100%;
+    border: none;
+}
+.search-icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: #febd68;
+    border: none;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    color: #0f1111;
+}
+.flag-image{
+   display: flex;
+   margin-left: 14px;
+   font-weight: bold;
+   font-size: 13px;
+   
+}
+.flag-icon{
+    height: 21.6px;
+    width: 20px;
+    margin-right: 2px;
+    margin-top: 14px;
+}
+.country-bar{
+    margin-top: 17.5px;
+}
+.box-signin{
+    margin-left: 14px;
+}
+span{
+    font-size: 0.75rem;
+}
+.nav-second{
+    font-weight:700;
+    font-size: 0.85rem;
+}
+.box-return{
+    margin-left: 18px;
+}
+.nav-cart i{
+   font-size: 30px;
+  
+}
+.nav-cart{
+    font-size:0.85rem;
+    font-weight: 700;
+}
+.panel{
+    height: 40px;
+    width: 100%;
+    background-color:#222f3d;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+    display: flex;
+}
+.panel-all{
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.panel-ops p{
+    display: inline;
+    margin-left: 15px;
+    font-weight: 500;
+}
+.panel-ops{
+    width: 70%;
+    font-size: 0.85rem;
+    margin-right: 80px;
+}
+.panel-deals{
+    font-size: 0.92rem;
+    font-weight:700 ;
+    margin-left: 40px;
+}
+.hero-section{
+    background-image: url(./hero_image.jpg);
+    height: 300px;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-msg{
+    height: 40px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    width: 95%;
+    margin-top: 200px;
+}
+a{
+    text-decoration: none;
+    color: #2162A1;
+}
+a:hover{
+    text-decoration: underline #2162A1 ;
+}
+.box{
+    height: 400px;
+    width: 23%;
+    background-color: white ;
+    margin-top: 5px;
+    padding: 20px 0px 15px;
+}
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+}
+img{
+   height: 300px;
+   width: 250px;
+   margin-top:1rem;
+   margin-bottom: 1rem;
+}
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.see-more{
+    color: #2162A1;
+    text-decoration: none;
+    font-weight: 100;
+    font-size: 0.9rem;
+}
+.see-more:hover{
+    text-decoration: underline #2162A1;
+}
+.carousel-container {
+    margin-top: 0px;
+    display: flex;
+    font-size: 21px;
+    align-items: center;
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+    height: 320px;
+    background-color: white;
+    margin-top: 10px;
+    width: 97%;
+    justify-content: space-evenly;
+}
+
+.head{
+    margin-top: 40px;
+    margin: 10px;
+    font-size: 21px;
+    background-color: white;
+    position: absolute;
+    margin-bottom: 270px;
+    margin-right: 1000px;
+}
+
+.carousel {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    
+}   
+
+.carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.item {
+    flex: none;
+    margin: 0 10px;
+}
+
+.item img {
+    width: 100%;
+    border-radius: 10px;
+    height: 200px;
+}
+
+.scroll-btn {
+    background-color: white;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 0 10px;
+    z-index: 10;
+    user-select: none;
+}
+
+.scroll-btn.left {
+    position: absolute;
+    left: 0;
+    display: flex;
+}
+
+.scroll-btn.right {
+    position: absolute;
+    right: 0;
+}
+footer{
+    width: 100%;
+}
+.foot-panel1{
+    background-color: #37475a;
+    height: 50px;
+    width: 100%;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 0.85rem;
+    margin-top: 10px;
+}
+.foot-panel1 a{
+    text-decoration: none;
+    color: white;
+}
+.foot-panel2{
+    display: flex;
+    background-color: #222f3d;
+    color: white;
+    height: 300px;
+    justify-content: space-evenly;
+}
+ul a{
+    color:#dddddd;
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+}
+ul{
+    margin-top: 30px;
+}
+ul a:hover{
+    text-decoration: underline #dddddd;
+}
+p{
+    font-weight: 700;
+}
+.foot-panel3{
+    height: 70px;
+    background-color: #222f3d;
+    border-top: 0.001px solid white;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.logo{
+    background-image: url(./amazon_logo.png);
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+.foot-panel4{
+    background-color: #0f1111;
+    color:#dddddd;
+    height: 80px;
+    text-align: center;
+    font-size: 0.7rem;
+}
+.pages{
+    padding-top: 20px;
+}
+.pages a{
+    color:#dddddd;
+    margin-left: 15px;
+}
+.pages a:hover{
+    text-decoration: underline #dddddd;
+}
+.copyright{
+    padding-top: 5px;
+}
